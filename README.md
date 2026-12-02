@@ -10,6 +10,7 @@
 | Java 并发 | [[多线程]] | 线程状态、线程池、volatile关键字、原子性、并发工具类 |
 | MySQL | [[MySQL基础]] | SQL、函数、约束 |
 | 工具库 | [[commons-io]] | IOUtils、FileUtils、FilenameUtils |
+| Spring Boot | [[SpringBoot]] | 视频内容：第一集 Web入门、第二集 路由映射与参数传递；原理讲解：项目依赖与starter、注解与组件扫描、参数绑定机制、热部署原理、HTTP状态码 |
 
 ## 组织方式
 

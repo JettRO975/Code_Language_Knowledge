@@ -3,5 +3,6 @@
   "theme": "obsidian",
   "cssTheme": "Blue Topaz",
   "interfaceFontFamily": "Microsoft PhagsPa",
-  "textFontFamily": ""
+  "textFontFamily": "",
+  "showRibbon": true
 }
