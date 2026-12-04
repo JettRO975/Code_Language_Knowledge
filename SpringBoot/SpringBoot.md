@@ -22,6 +22,7 @@ Spring Boot 学习笔记。跟的是 B 站《1天搞定SpringBoot+Vue全栈开�
 - [[第1集-Web入门]] —— Initializr 建项目、第一个接口、devtools 热部署
 - [[第2集-路由映射与参数传递]] —— `@RequestMapping`、`@RequestParam`、GET / POST 参数
 - [[第3集-静态资源与文件上传]] —— 静态资源访问、`MultipartFile` 上传、拦截器（仅演示）
+- [[第4集-RESTful与Swagger]] —— RESTful 风格、接口文档（概念课，未写代码）
 
 ## 原理讲解（按主题）
 
@@ -37,6 +38,11 @@ Spring Boot 学习笔记。跟的是 B 站《1天搞定SpringBoot+Vue全栈开�
 - [[文件上传]] —— `MultipartFile`、`getRealPath` 的坑、大小限制、安全隐患
 - [[拦截器]] —— `HandlerInterceptor` 三个方法与执行顺序
 - [[HTTP状态码]] —— 404 / 405 / 400 / 415 / 500 的区别与排查顺序
+
+### 接口设计
+
+- [[RESTful架构]] —— 资源、URI 设计、HTTP 方法语义、幂等性
+- [[接口文档Swagger]] —— OpenAPI、Springfox 已停更、springdoc 3.x 版本对应
 
 ### 配置与工具
 
