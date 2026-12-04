@@ -6,7 +6,9 @@ tags:
 
 # SpringBoot
 
-Spring Boot 学习笔记。教程是 2022 年的（Spring Boot 2.x），实际项目跑在 **Spring Boot 4.2.0**，跨了两个大版本，差异处已标注。
+Spring Boot 学习笔记。跟的是 B 站《1天搞定SpringBoot+Vue全栈开发》（2022 年，Spring Boot 2.x），实际项目跑在 **Spring Boot 4.2.0**，跨了两个大版本，差异处已标注。
+
+- 课程进度、集数与分P对应关系、版本差异预警：见 [[课程大纲]]
 
 笔记分两类，用途不同：
 
@@ -17,8 +19,9 @@ Spring Boot 学习笔记。教程是 2022 年的（Spring Boot 2.x），实际�
 
 ## 视频内容（按集数）
 
-- [[第一集-Web入门]] —— Initializr 建项目、第一个接口、devtools 热部署
-- [[第二集-路由映射与参数传递]] —— `@RequestMapping`、`@RequestParam`、GET / POST 参数
+- [[第1集-Web入门]] —— Initializr 建项目、第一个接口、devtools 热部署
+- [[第2集-路由映射与参数传递]] —— `@RequestMapping`、`@RequestParam`、GET / POST 参数
+- [[第3集-静态资源与文件上传]] —— 静态资源访问、`MultipartFile` 上传、拦截器（仅演示）
 
 ## 原理讲解（按主题）
 
@@ -30,6 +33,9 @@ Spring Boot 学习笔记。教程是 2022 年的（Spring Boot 2.x），实际�
 
 - [[注解与组件扫描]] —— `@SpringBootApplication` 三注解、扫描范围、`@RestController`
 - [[参数绑定机制]] —— `@RequestParam`、无注解默认解析、`-parameters`、表单与对象绑定
+- [[静态资源访问]] —— `static-path-pattern`（入口）与 `static-locations`（仓库）
+- [[文件上传]] —— `MultipartFile`、`getRealPath` 的坑、大小限制、安全隐患
+- [[拦截器]] —— `HandlerInterceptor` 三个方法与执行顺序
 - [[HTTP状态码]] —— 404 / 405 / 400 / 415 / 500 的区别与排查顺序
 
 ### 配置与工具
