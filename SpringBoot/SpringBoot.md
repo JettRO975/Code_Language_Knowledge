@@ -23,6 +23,7 @@ Spring Boot 学习笔记。跟的是 B 站《1天搞定SpringBoot+Vue全栈开�
 - [[第2集-路由映射与参数传递]] —— `@RequestMapping`、`@RequestParam`、GET / POST 参数
 - [[第3集-静态资源与文件上传]] —— 静态资源访问、`MultipartFile` 上传、拦截器（仅演示）
 - [[第4集-RESTful与Swagger]] —— RESTful 风格、接口文档（概念课，未写代码）
+- [[第5集-MybatisPlus快速上手]] —— 依赖适配、BaseMapper 通用 CRUD、数据源配置
 
 ## 原理讲解（按主题）
 
@@ -44,6 +45,11 @@ Spring Boot 学习笔记。跟的是 B 站《1天搞定SpringBoot+Vue全栈开�
 - [[RESTful架构]] —— 资源、URI 设计、HTTP 方法语义、幂等性
 - [[HTTP请求方法]] —— GET 与 POST 的六个区别、POST 的本质、幂等性
 - [[接口文档Swagger]] —— OpenAPI、Springfox 已停更、springdoc 3.x 版本对应
+
+### 数据库
+
+- [[MyBatis-Plus入门]] —— BaseMapper、SQL 生成原理、QueryWrapper、主键类型坑
+- [[数据源与连接池]] —— DataSource、连接池、Druid、URL 参数、连接失败排查
 
 ### 配置与工具
 
