@@ -42,6 +42,7 @@ Spring Boot 学习笔记。跟的是 B 站《1天搞定SpringBoot+Vue全栈开�
 ### 接口设计
 
 - [[RESTful架构]] —— 资源、URI 设计、HTTP 方法语义、幂等性
+- [[HTTP请求方法]] —— GET 与 POST 的六个区别、POST 的本质、幂等性
 - [[接口文档Swagger]] —— OpenAPI、Springfox 已停更、springdoc 3.x 版本对应
 
 ### 配置与工具

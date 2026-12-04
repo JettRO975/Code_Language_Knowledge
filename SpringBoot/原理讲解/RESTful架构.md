@@ -105,6 +105,20 @@ public class UserController {
 3. **全部返回 200**：即使出错了也返回 200 再在 body 里写 code，那是「伪 REST」
 4. **单数资源名**：`/user/1` 不如 `/users/1` 常见
 
+### query 参数不是敌人
+
+第 5 个要单独说：**不要以为 RESTful 就不能用问号**。问号完全合法，关键看用途。
+
+| 场景 | 正确写法 | 错误写法 |
+| --- | --- | --- |
+| 标识某一个具体资源 | `GET /users/1` | `GET /users?id=1` |
+| 筛选 / 分页 / 排序 | `GET /users?role=admin&page=2` | — |
+
+**分界线**：
+
+- 路径参数 → 「要哪一个」
+- query 参数 → 「怎么筛、怎么排、第几页」
+
 ## 相关
 
 - [[第4集-RESTful与Swagger]]
