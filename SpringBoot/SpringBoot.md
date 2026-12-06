@@ -51,6 +51,7 @@ Spring Boot 学习笔记。跟的是 B 站《1天搞定SpringBoot+Vue全栈开�
 
 - [[MyBatis-Plus入门]] —— BaseMapper、SQL 生成原理、QueryWrapper、主键类型坑
 - [[MyBatis多表查询与字段映射]] —— @Results/@One/@Many、N+1 问题、JOIN 替代、分页
+- [[手写SQL还是ORM]] —— 单表用框架、多表手写 SQL 的取舍与三条红线
 - [[数据源与连接池]] —— DataSource、连接池、Druid、URL 参数、连接失败排查
 
 ### 配置与工具

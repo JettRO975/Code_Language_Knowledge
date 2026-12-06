@@ -143,5 +143,6 @@ userMapper.selectPage(page, null);
 ## 相关
 
 - [[第6集-多表查询与字段映射]]
+- [[手写SQL还是ORM]]
 - [[MyBatis-Plus入门]]
 - [[数据源与连接池]]
