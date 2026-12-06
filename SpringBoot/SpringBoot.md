@@ -24,6 +24,7 @@ Spring Boot 学习笔记。跟的是 B 站《1天搞定SpringBoot+Vue全栈开�
 - [[第3集-静态资源与文件上传]] —— 静态资源访问、`MultipartFile` 上传、拦截器（仅演示）
 - [[第4集-RESTful与Swagger]] —— RESTful 风格、接口文档（概念课，未写代码）
 - [[第5集-MybatisPlus快速上手]] —— 依赖适配、BaseMapper 通用 CRUD、数据源配置
+- [[第6集-多表查询与字段映射]] —— @Results/@One/@Many 字段与关联映射（仅了解，未写代码）
 
 ## 原理讲解（按主题）
 
@@ -49,6 +50,7 @@ Spring Boot 学习笔记。跟的是 B 站《1天搞定SpringBoot+Vue全栈开�
 ### 数据库
 
 - [[MyBatis-Plus入门]] —— BaseMapper、SQL 生成原理、QueryWrapper、主键类型坑
+- [[MyBatis多表查询与字段映射]] —— @Results/@One/@Many、N+1 问题、JOIN 替代、分页
 - [[数据源与连接池]] —— DataSource、连接池、Druid、URL 参数、连接失败排查
 
 ### 配置与工具
